@@ -1,9 +1,8 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
-
-import Navbar from "../Components/Navbar";
-import Loading from "../Components/Loading";
-import Error from "../Components/Error";
+import Navbar from "../components/Navbar";
+import Loading from "../components/Loading";
+import Error from "../components/Error";
 
 import { getRecipeById } from "../services/recipeApi";
 import {

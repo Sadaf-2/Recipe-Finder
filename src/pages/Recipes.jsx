@@ -1,14 +1,13 @@
 import { useEffect, useState } from "react";
-
-import Navbar from "../Components/Navbar";
-import SearchBar from "../Components/SearchBar";
-import CategoryFilter from "../Components/CategoryFilter";
-import RecipeCard from "../Components/RecipeCard";
+import Navbar from "../components/Navbar";
+import SearchBar from "../components/SearchBar";
+import CategoryFilter from "../components/CategoryFilter";
+import RecipeCard from "../components/RecipeCard";
 
 import { searchRecipes } from "../services/recipeApi";
 
-import Loading from "../Components/Loading";
-import Error from "../Components/Error";
+import Loading from "../components/Loading";
+import Error from "../components/Error";
 function Recipes() {
 
   const [recipes, setRecipes] = useState([]);
